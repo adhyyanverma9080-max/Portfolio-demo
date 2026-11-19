@@ -1,5 +1,5 @@
 Link:- https://rajatsharma31.github.io/Portfolio/
-# Rajat Sharma | Student Portfolio Website
+# Adhyyan Verma | Student Portfolio Website
 
 A responsive, single-page portfolio website built with plain **HTML5** and **CSS3** as part of the BCA first-year curriculum at **Dezyne École College, Ajmer**.
 
@@ -129,7 +129,7 @@ The responsive CSS is at the very end of `style.css`.
 
 ## Author
 
-**Rajat Sharma**
+**Adhyyan verma**
 BCA First Year, Dezyne École College, Ajmer
 
 © 2026 Rajat sharma | Student Portfolio | HTML5 & CSS3 Assignment Project
