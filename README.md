@@ -1,4 +1,4 @@
-Link:- https://rajatsharma31.github.io/Portfolio/
+Link:-https://adhyyanverma9080-max.github.io/Portfolio/
 # Adhyyan Verma | Student Portfolio Website
 
 A responsive, single-page portfolio website built with plain **HTML5** and **CSS3** as part of the BCA first-year curriculum at **Dezyne École College, Ajmer**.
