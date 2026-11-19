@@ -132,4 +132,4 @@ The responsive CSS is at the very end of `style.css`.
 **Adhyyan verma**
 BCA First Year, Dezyne École College, Ajmer
 
-© 2026 Rajat sharma | Student Portfolio | HTML5 & CSS3 Assignment Project
+© 2026 Adhyyan veram | Student Portfolio | HTML5 & CSS3 Assignment Project
