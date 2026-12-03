@@ -5,7 +5,7 @@ A responsive, single-page portfolio website built with plain **HTML5** and **CSS
 
 No frameworks, no JavaScript. Just HTML and CSS.
 
----
+----
 
 ## Preview
 
@@ -22,7 +22,7 @@ The page has six sections, from top to bottom:
 
 A footer closes the page.
 
----
+----
 
 ## Features
 
@@ -38,7 +38,7 @@ A footer closes the page.
 - Contact form that opens the visitor's email app
 - Colors and fonts controlled from one place using CSS variables
 
----
+----
 
 ## Project structure
 
@@ -54,7 +54,7 @@ Project/
 
 > Make sure the three image files have exactly these names, or update the `src` in `index.html`.
 
----
+----
 
 ## How to run
 
@@ -64,7 +64,7 @@ Project/
 
 An internet connection is needed the first time, because the fonts and icons load from the web.
 
----
+----
 
 ## Built with
 
@@ -73,7 +73,7 @@ An internet connection is needed the first time, because the fonts and icons loa
 - **Google Fonts**: Bricolage Grotesque (headings) and Figtree (body text)
 - **Font Awesome 6**: icons
 
----
+----
 
 ## Color palette
 
@@ -91,7 +91,7 @@ All colors are set once at the top of `style.css` in `:root`.
 
 To change the look of the whole site, edit these values.
 
----
+----
 
 ## Responsive breakpoints
 
@@ -103,7 +103,7 @@ To change the look of the whole site, edit these values.
 
 The responsive CSS is at the very end of `style.css`.
 
----
+----
 
 ## How to customize
 
@@ -114,7 +114,7 @@ The responsive CSS is at the very end of `style.css`.
 - **Contact email:** change the address in the form's `action="mailto:..."`.
 - **Photos:** replace `laptop.jpg`, `about.jpg` and `contact.jpg` with your own pictures.
 
----
+----
 
 ## What I learned
 
@@ -125,7 +125,7 @@ The responsive CSS is at the very end of `style.css`.
 - Using `position: sticky` for the About photo
 - Styling forms, cards and hover effects
 
----
+----
 
 ## Author
 
