@@ -208,8 +208,8 @@ body {
 
   .yellow {
     position: absolute;
-    top: 5;
-    right: -10px;
+    top: -19;
+    right: -15px;
     width: 250px;
     height: 250px;
     background: var(--marigold);
