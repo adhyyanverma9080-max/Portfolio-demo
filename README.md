@@ -114,7 +114,7 @@ The responsive CSS is at the very end of `style.css`.
 - **Contact email:** change the address in the form's `action="mailto:..."`.
 - **Photos:** replace `laptop.jpg`, `about.jpg` and `contact.jpg` with your own pictures.
 
-----
+---
 
 ## What I learned
 
